@@ -6,7 +6,7 @@
 * Generate validator id error
 * Operator can't link to root node
 
-### How to restart to make it work?
+### How?
 
 #### For operator
 
