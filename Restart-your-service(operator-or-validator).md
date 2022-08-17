@@ -92,7 +92,7 @@
    * Select write contract
    * Connect to your Web3 wallet address (Must be your same wallet address to execute validator registration on SafeStake network)
    * Fill your public key and call **deleteValidator** method
-   * Wait transaction to be fulfill on Ropsten testnet and done!
+   * Wait transaction to be fulfilled on Ropsten testnet and done!
 
  * Register as a validator again. 
    
