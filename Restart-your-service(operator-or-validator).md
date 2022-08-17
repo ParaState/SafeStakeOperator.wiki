@@ -67,14 +67,14 @@
 
   * Click to [contract address](https://ropsten.etherscan.io/address/0xEE56aB0FfAD43e003a1c0517E6583D036A1A56b2#code)
   * Select write contract
-  * Connect to your wallet address(Must be your register address last time)
+  * Connect to your wallet address(Must be your same wallet address to execute operator registration on SafeStake network last time)
   * Fill your public key and call **deleteOperator** method
   
     > This public key is not the public key you got last step, it is the bytes hex string of it. You can get it on your last register transaction input data(decode the raw data).
     
-  * Wait transaction be packed
+  * Wait transaction to be fulfilled. 
 
-* Register to be a operator
+* Register as an operator agian. 
   
   * Go to [safestake web](http://testnet.safestake.xyz/) to do it
 
@@ -90,7 +90,7 @@
  
    * Click to [contract address](https://ropsten.etherscan.io/address/0xEE56aB0FfAD43e003a1c0517E6583D036A1A56b2#code)
    * Select write contract
-   * Connect to your Web3 wallet address (Must be your same wallet address to execute validator registration on SafeStake network)
+   * Connect to your Web3 wallet address (Must be your same wallet address to execute validator registration on SafeStake network last time)
    * Fill your public key and call **deleteValidator** method
    * Wait transaction to be fulfilled on Ropsten testnet and done!
 
