@@ -74,7 +74,7 @@
     
   * Wait transaction to be fulfilled. 
 
-* Register as an operator agian. 
+* Register as an operator again. 
   
   * Go to [safestake web](http://testnet.safestake.xyz/) to do it
 
