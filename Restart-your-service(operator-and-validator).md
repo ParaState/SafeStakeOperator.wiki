@@ -72,7 +72,7 @@
   
     > This public key is not the public key you got last step, it is the bytes hex string of it. You can get it on your last register transaction input data(decode the raw data).
     
-  * Wait transaction to be fulfilled. 
+  * Wait for the transaction to be fulfilled. 
 
 * Register as an operator again. 
   
@@ -92,7 +92,7 @@
    * Select write contract
    * Connect to your Web3 wallet address (Must be your same wallet address to execute validator registration on SafeStake network last time)
    * Fill your public key and call **deleteValidator** method
-   * Wait transaction to be fulfilled on Ropsten testnet and done!
+   * Wait for the transaction to be fulfilled on Ropsten testnet and done!
 
  * Register as a validator again. 
    
