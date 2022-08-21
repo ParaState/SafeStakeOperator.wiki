@@ -19,18 +19,14 @@
   cd dvf
   sudo docker compose -f docker-compose-operator down
   ```
-  
-* Find to your operator data directory
-
-  ```
-  cd /data/operator
-  ```
+ 
 
 * Delete some error data
 
   ```
-   sudo rm -rf ./ropsten/validators/
-   sudo rm -rf ./ropsten/secrets/
+   sudo rm -rf /data/operator/ropsten/validators/
+   sudo rm -rf /data/operator/ropsten/secrets/
+   sudo rm -rf /data/operator/ropsten/dvf_node_db/
    
   ```
 
