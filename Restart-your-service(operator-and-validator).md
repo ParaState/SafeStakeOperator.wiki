@@ -13,12 +13,6 @@
 * Login your server
 * Set firewall rules 
 ![firewall rule](https://github.com/ParaState/SafeStakeOperator/blob/main/imgs/firewall_rule.png?raw=true)
-* Stop your service
-
-  ```
-  cd dvf
-  sudo docker compose -f docker-compose-operator down
-  ```
  
 
 * Delete some error data
@@ -49,7 +43,7 @@
 * Start your service
 
   ```
-   sudo docker compose -f docker-compose-operator up -d
+   sudo docker compose -f docker-compose-operator up operator -d
    // if you want to see logs(optional)
    sudo docker compose -f docker-compose-operator logs -f
   ```
